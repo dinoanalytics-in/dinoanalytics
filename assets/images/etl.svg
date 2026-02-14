@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="180" viewBox="0 0 1100 180" role="img" aria-label="Animated ETL pipeline">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <style>
+      @keyframes flow {
+        0% { stroke-dashoffset: 600; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .moving {
+        stroke-dasharray: 10 10;
+        animation: flow 3s linear infinite;
+      }
+    </style>
+  </defs>
+  <!-- Stages: Sources -> Ingest -> Transform (Databricks) -> Lake/Warehouse -> BI -->
+  <g font-family="Inter, Arial, sans-serif" font-size="14" fill="#e5f6ed">
+    <rect x="40" y="30" width="110" height="60" rx="10" fill="#0b3d2a" stroke="#16a34a"/>
+    <text x="95" y="65" text-anchor="middle">Sources</text>
+
+    <rect x="240" y="30" width="110" height="60" rx="10" fill="#0b3d2a" stroke="#16a34a"/>
+    <text x="295" y="65" text-anchor="middle">Ingest</text>
+
+    <rect x="440" y="15" width="150" height="90" rx="14" fill="#093424" stroke="#22c55e"/>
+    <text x="515" y="55" text-anchor="middle">Transform</text>
+    <text x="515" y="75" text-anchor="middle" fill="#86efac">(Databricks)</text>
+
+    <rect x="690" y="30" width="140" height="60" rx="12" fill="#0b3d2a" stroke="#16a34a"/>
+    <text x="760" y="65" text-anchor="middle">Lake/Warehouse</text>
+
+    <rect x="920" y="30" width="110" height="60" rx="10" fill="#0b3d2a" stroke="#16a34a"/>
+    <text x="975" y="65" text-anchor="middle">BI</text>
+
+    <!-- connecting lines with moving dashes -->
+    <path d="M150,60 L240,60" stroke="url(#p)" stroke-width="6" class="moving"/>
+    <path d="M350,60 L440,60" stroke="url(#p)" stroke-width="6" class="moving"/>
+    <path d="M590,60 L690,60" stroke="url(#p)" stroke-width="6" class="moving"/>
+    <path d="M830,60 L920,60" stroke="url(#p)" stroke-width="6" class="moving"/>
+  </g>
+</svg>

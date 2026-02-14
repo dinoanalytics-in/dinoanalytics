@@ -1,0 +1,10 @@
+
+{
+  "name": "Deno Analytics",
+  "short_name": "Deno",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a3d2b",
+  "theme_color": "#22c55e",
+  "icons": []
+}
