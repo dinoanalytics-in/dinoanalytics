@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact | DinoAnalytics</title>
+  <meta name="description" content="Contact DinoAnalytics via LinkedIn, Instagram, or email. Share your goals and we'll get in touch quickly." />
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff" />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="DinoAnalytics" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DinoAnalytics",
+  "url": "https://www.dinoanalytics.com/",
+  "logo": "https://www.dinoanalytics.com/assets/images/logo.svg",
+  "sameAs": [
+    "https://www.linkedin.com/company/dino-analytics",
+    "https://instagram.com/dinoanalytics"
+  ]
+}
+</script>
+
+  <link rel="canonical" href="https://www.dinoanalytics.com/contact.html" />
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top" aria-label="Primary navigation">
+    <div class="container-xxl">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="assets/images/logo.svg" width="130" height="34" class="me-2" alt="DinoAnalytics logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-success text-white ms-lg-2" href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero-light">
+    <div class="container-xxl py-5">
+      <h1 class="display-6 fw-semibold text-dark">Contact Us</h1>
+      <p class="lead text-muted">We'd love to hear about your data challenges and goals.</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container-xxl">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card feature-tile h-100">
+            <div class="card-body">
+              <h2 class="h5 mb-3">Write to us</h2>
+              <form id="contactForm" class="row g-3" action="https://formspree.io/f/yourkey" method="POST">
+                <div class="col-md-6">
+                  <label for="cname" class="form-label">Your Name</label>
+                  <input type="text" class="form-control form-control-lg" id="cname" name="name" required autocomplete="name">
+                </div>
+                <div class="col-md-6">
+                  <label for="cemail" class="form-label">Email</label>
+                  <input type="email" class="form-control form-control-lg" id="cemail" name="email" required autocomplete="email">
+                </div>
+                <div class="col-12">
+                  <label for="cmsg" class="form-label">Message</label>
+                  <textarea class="form-control" id="cmsg" name="message" rows="5" required></textarea>
+                </div>
+                <input type="hidden" name="_subject" value="New inquiry - DinoAnalytics" />
+                <input type="hidden" name="_template" value="table" />
+                <div class="col-12 d-flex gap-2 align-items-center">
+                  <button type="submit" class="btn btn-success">Send Message</button>
+                  <div id="contactStatus" class="small text-muted"></div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card feature-tile h-100">
+            <div class="card-body">
+              <h2 class="h5 mb-3">Connect</h2>
+              <ul class="list-unstyled">
+                <li class="mb-2">LinkedIn: <a href="https://www.linkedin.com/company/dino-analytics" rel="noopener">linkedin.com/company/dino-analytics</a></li>
+                <li class="mb-2">Instagram: <a href="https://instagram.com/dinoanalytics" rel="noopener">@dinoanalytics</a></li>
+                <li class="mb-2">Email: <a href="mailto:hello@dinoanalytics.com">hello@dinoanalytics.com</a></li>
+              </ul>
+              <p class="small text-muted">We respond within one business day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  
+  <footer class="py-4 bg-white border-top text-secondary">
+    <div class="container-xxl small d-flex flex-column flex-lg-row justify-content-between gap-3">
+      <div>© 2026 DinoAnalytics. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a class="link-secondary" href="about.html">About</a>
+        <a class="link-secondary" href="services.html">Services</a>
+        <a class="link-secondary" href="careers.html">Careers</a>
+        <a class="link-secondary" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

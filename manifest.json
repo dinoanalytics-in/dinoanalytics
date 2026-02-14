@@ -1,0 +1,10 @@
+
+{
+  "name": "DinoAnalytics",
+  "short_name": "Dino",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "icons": []
+}
