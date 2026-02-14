@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | ArunAnalytics</title>
+  <meta name="description" content="ArunAnalytics is a next‑gen Data & AI consulting firm." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  
+<header class="site-header" role="banner">
+  <div class="container nav-container">
+    <a href="index.html" class="logo" aria-label="ArunAnalytics Home">
+      <!-- Inline animated logo -->
+      <svg class="aa-logo" width="150" height="40" viewBox="0 0 300 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+        <title id="logoTitle">ArunAnalytics logo</title>
+        <desc id="logoDesc">Stylized A with rising bars</desc>
+        <defs>
+          <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#5B8EFF"/>
+            <stop offset="100%" stop-color="#7EE7F2"/>
+          </linearGradient>
+          <linearGradient id="grad2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#7EE7F2"/>
+            <stop offset="100%" stop-color="#5B8EFF"/>
+          </linearGradient>
+          <clipPath id="clipA">
+            <polygon points="20,70 50,10 80,70"/>
+          </clipPath>
+        </defs>
+        <!-- A outline -->
+        <polygon class="a-stroke" points="20,70 50,10 80,70 68,70 50,35 32,70" fill="none" stroke="url(#grad)" stroke-width="6" stroke-linejoin="round"/>
+        <!-- Rising bars inside A -->
+        <g clip-path="url(#clipA)">
+          <rect class="bar b1" x="36" y="60" width="6" height="10" rx="2" fill="url(#grad2)"/>
+          <rect class="bar b2" x="46" y="55" width="6" height="15" rx="2" fill="url(#grad2)"/>
+          <rect class="bar b3" x="56" y="50" width="6" height="20" rx="2" fill="url(#grad2)"/>
+        </g>
+        <!-- Wordmark -->
+        <g class="wordmark" transform="translate(100,18)" fill="#0F172A">
+          <text font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-size="24" font-weight="700">Arun</text>
+          <text x="78" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-size="24" font-weight="400">Analytics</text>
+        </g>
+      </svg>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav id="site-nav" class="site-nav" role="navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>About Us</h1>
+        <p class="lead">We partner with enterprises to deliver measurable business outcomes through data and AI.</p>
+      </div>
+    </section>
+
+    <section class="about-grid container">
+      <div class="tile reveal"><h3>Our Mission</h3><p>Democratize analytics and accelerate innovation responsibly.</p></div>
+      <div class="tile reveal" style="--d:0.05s"><h3>Our Approach</h3><p>Start small, deliver fast, scale what works.</p></div>
+      <div class="tile reveal" style="--d:0.1s"><h3>Values</h3><p>Customer impact, curiosity, craft, and integrity.</p></div>
+    </section>
+
+    <section class="team container">
+      <h2 class="center">Leadership</h2>
+      <div class="grid-3">
+        <div class="card person reveal"><div class="avatar">A</div><h4>Arun Yogesh</h4><p>Founder & Principal, Data Engineering</p></div>
+        <div class="card person reveal" style="--d:0.05s"><div class="avatar">M</div><h4>Mentor</h4><p>AI Strategy</p></div>
+        <div class="card person reveal" style="--d:0.1s"><div class="avatar">T</div><h4>Tech Lead</h4><p>Cloud & Platform</p></div>
+      </div>
+    </section>
+  </main>
+  
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div>
+      <h4>ArunAnalytics</h4>
+      <p>Transforming businesses with Data & AI.</p>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Legal</h5>
+      <ul>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Follow</h5>
+      <ul class="socials">
+        <li><a href="#" aria-label="LinkedIn">in</a></li>
+        <li><a href="#" aria-label="Twitter">X</a></li>
+        <li><a href="#" aria-label="YouTube">▶</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footnote">© 2026 ArunAnalytics. All rights reserved.</div>
+</footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

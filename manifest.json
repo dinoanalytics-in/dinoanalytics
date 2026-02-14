@@ -1,0 +1,10 @@
+
+{
+  "name": "ArunAnalytics",
+  "short_name": "ArunAnalytics",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0B1026",
+  "theme_color": "#5B8EFF",
+  "icons": []
+}
